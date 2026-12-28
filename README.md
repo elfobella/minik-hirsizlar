@@ -19,3 +19,5 @@ Telefonu yan çevir. Arkadaşınla oynamak için "Arkadaşınla oyna"ya bas ve �
 Koşu, düşme ve bazı tepkilerin hareketleri Kay Lousberg'in [KayKit Character Animations](https://www.kaylousberg.com) paketinden (CC0) uyarlandı.
 
 Bu depoda yalnız oyunun derlenmiş hâli bulunur.
+
+[Gizlilik ve kurallar](https://elfobella.github.io/minik-hirsizlar/gizlilik.html)
