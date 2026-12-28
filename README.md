@@ -14,7 +14,7 @@ Telefonu yan çevir. Arkadaşınla oynamak için "Arkadaşınla oyna"ya bas ve �
 | Arkadaşını it, basılı tutunca çek | mor düğme | Q |
 | Fırlat | kırmızı düğme | F |
 | Tepkiler | yüz düğmesi | T, 1–9 |
-| Görev kâğıdı | sol üstteki kâğıt | G |
+| Menü (iş değiştir, ayarlar, davet, çıkış) | sağ üstteki düğme | Esc |
 
 Koşu, düşme ve bazı tepkilerin hareketleri Kay Lousberg'in [KayKit Character Animations](https://www.kaylousberg.com) paketinden (CC0) uyarlandı.
 
